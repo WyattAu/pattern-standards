@@ -44,7 +44,7 @@ practice per domain lives in [`references/`](references/):
 | [`field-data-layer.md`](references/field-data-layer.md) | session hygiene, consumer inbox, sticky read-after-write (P106–P108) |
 | [`field-ml.md`](references/field-ml.md) | train/serve skew guards, model registry, experiment bucketing + SRM (P111–P113) |
 | [`frontier.md`](references/frontier.md) | epistemic types, choreography, constraint manifolds, spec-as-source (X1–X7) |
-| [`decision-graph.md`](references/decision-graph.md) | task-type routing: 31 nodes, MANDATORY sets, ASK branches, REFUSE edges (§6) |
+| [`decision-graph.md`](references/decision-graph.md) | task-type routing: 35 nodes, MANDATORY sets, ASK branches, REFUSE edges (§6) |
 | [`catalog.md`](references/catalog.md) | the full ID catalog with maturity stamps (mirrors all reference headings) |
 
 ## Status

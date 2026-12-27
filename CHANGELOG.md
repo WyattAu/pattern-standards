@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## 2026-12-27
+- Nodes N32–N35 authored from incident triage (11 uncovered classes in 78
+  incident records → 4 nodes; evidence: estate-registries incidents +
+  idea-pattern-node-gaps): N32 durable state placement (T28/P83/P19),
+  N33 regenerable resource bounding (P44/P100/P94), N34 wire/format
+  compatibility (P71/P57/T40), N35 evidence freshness & paired
+  remediation (P21/T28/P94). Node index + counts synced (35 nodes);
+  9 incident-derived eval cases added, route-eval 80/80; one prior
+  N28 expectation re-pointed to N33 — the new node absorbs the
+  quota-bounding mechanism it names.
+
 ## 2026-11-15
 - M2 foundation: adoption format (`references/adoption-format.md`) + `scripts/adoption-check.py` mechanical validation; accessctl is the first declaring repo.
 - ADR-0001 X5 pilot started: operator surface shipped in accessctl 0.2.0; escape audit + property-test criteria green (evidence in adr/0001 §4a); pending: consumer feature review + nightly soak.
